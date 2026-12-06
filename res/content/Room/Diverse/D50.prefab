@@ -456,7 +456,7 @@
 				{
 					"type": "model",
 					"name": "leftDoor",
-					"source": "content/Art/Asset/Generique/Walls/wall03.fbx",
+					"source": "content/Art/Asset/Generique/Walls/Great_door.fbx",
 					"props": {
 						"id": "D50_leftDoor",
 						"type": 4,
@@ -470,7 +470,7 @@
 				{
 					"type": "model",
 					"name": "rightDoor",
-					"source": "content/Art/Asset/Generique/Walls/wall03.fbx",
+					"source": "content/Art/Asset/Generique/Walls/Great_door.fbx",
 					"props": {
 						"id": "D50_rightDoor",
 						"type": 4,
@@ -517,6 +517,18 @@
 					"scaleZ": 0.9925
 				}
 			]
+		},
+		{
+			"type": "advancedDecal",
+			"name": "advancedDecal",
+			"x": 0.04524456025198731,
+			"y": -6.129503012789007,
+			"z": 5.611109311184129,
+			"scaleX": 6.132262159663023,
+			"scaleY": 6.132262159663023,
+			"scaleZ": 6.132262159663023,
+			"rotationX": -89.99999999999999,
+			"normalMap": "content/Art/Asset/Wall/Diverse/Module/Decal_flower_Normal.png"
 		}
 	]
 }

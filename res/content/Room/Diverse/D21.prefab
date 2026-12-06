@@ -96,6 +96,17 @@
 							"type": "model",
 							"name": "Ivy01",
 							"source": "content/Art/Asset/Vegetation/Foliage/Ivy01.fbx",
+							"x": -3.850641139762255,
+							"y": 4.627714915214283,
+							"z": 1.0434882192291162,
+							"scaleX": 0.6854876732974378,
+							"scaleY": 0.6854876732974378,
+							"scaleZ": 0.6854876732974378
+						},
+						{
+							"type": "model",
+							"name": "Ivy01",
+							"source": "content/Art/Asset/Vegetation/Foliage/Ivy01.fbx",
 							"x": -3.6123,
 							"y": -5.8592,
 							"z": 0.6166,
@@ -256,12 +267,12 @@
 							"type": "model",
 							"name": "Monstera02",
 							"source": "content/Art/Asset/Vegetation/Foliage/Monstera02.fbx",
-							"x": -5.296208916758183,
+							"x": -4.168194502923719,
 							"y": -1.7026737926085092,
-							"z": -0.02163409357450985,
-							"scaleX": 0.8203,
-							"scaleY": 0.8203,
-							"scaleZ": 0.8203,
+							"z": -0.19513635910737048,
+							"scaleX": 0.946655621330113,
+							"scaleY": 0.946655621330113,
+							"scaleZ": 0.946655621330113,
 							"rotationZ": -93.164
 						}
 					]
@@ -298,6 +309,44 @@
 							"x": 2.786,
 							"y": -0.046,
 							"z": -0.608
+						},
+						{
+							"type": "model",
+							"name": "column05",
+							"source": "content/Art/Asset/Generique/blocs/column05.fbx",
+							"x": -2.8188,
+							"y": 5.2134,
+							"z": -1.9158,
+							"rotationY": 6.7054,
+							"rotationZ": 90
+						},
+						{
+							"type": "model",
+							"name": "column05",
+							"source": "content/Art/Asset/Generique/blocs/column05.fbx",
+							"x": -2.8188,
+							"y": -5.7931,
+							"z": -1.9158,
+							"rotationY": -5.02,
+							"rotationZ": -180
+						},
+						{
+							"type": "model",
+							"name": "column05_broken",
+							"source": "content/Art/Asset/Generique/blocs/column05_broken.fbx",
+							"x": -2.8188,
+							"y": -3.3849,
+							"z": -1.9158,
+							"rotationZ": 99
+						},
+						{
+							"type": "model",
+							"name": "column05_broken02",
+							"source": "content/Art/Asset/Generique/blocs/column05_broken02.fbx",
+							"x": -2.8188,
+							"y": 2.9726,
+							"z": -1.9158,
+							"rotationZ": -90
 						},
 						{
 							"type": "shader",
@@ -521,8 +570,8 @@
 							"type": "model",
 							"name": "Ground_Debris02",
 							"source": "content/Art/Asset/Generique/bridges/Ground_Debris02.fbx",
-							"x": -6.268138912506837,
-							"y": 4.977083582891153,
+							"x": -4.311632066682167,
+							"y": 2.120644433973956,
 							"z": 1.103028993522074,
 							"scaleX": 0.47600000000000003,
 							"scaleY": 0.7121000000000002,
@@ -1103,7 +1152,8 @@
 							"source": "content/Art/Asset/Generique/blocs/column05.fbx",
 							"x": -2.8188,
 							"y": 5.4553,
-							"z": -1.9158
+							"z": -1.9158,
+							"rotationZ": 89.99999999999999
 						},
 						{
 							"type": "model",
@@ -1130,7 +1180,7 @@
 							"x": -2.8188,
 							"y": -3.384933985385243,
 							"z": -1.9158,
-							"rotationZ": 9
+							"rotationZ": 98.99999999999999
 						},
 						{
 							"type": "model",

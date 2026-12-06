@@ -365,6 +365,29 @@
 					]
 				}
 			]
+		},
+		{
+			"type": "model",
+			"name": "levier",
+			"source": "content/Art/Asset/Generique/blocs/cube_stone01.fbx",
+			"props": {
+				"id": "D16_levier",
+				"type": 14,
+				"$cdbtype": "element",
+				"props": {
+					"disableOnActivate": [
+						{
+							"ref": "D26_leftDoor"
+						}
+					]
+				}
+			},
+			"x": 5.814050996697709,
+			"y": -2.362849959775443,
+			"z": 2.162700570522662,
+			"rotationX": -0.00000814462207880196,
+			"rotationY": 2.4382158514140184e-11,
+			"rotationZ": -1.7329676657752179e-18
 		}
 	]
 }

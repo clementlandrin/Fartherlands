@@ -35,15 +35,8 @@
 				"__refMode": "modelSpec"
 			},
 			"default": {
-				"mode": "PBR",
-				"blend": "None",
-				"shadows": true,
-				"culling": "Back",
-				"depthTest": "Less",
-				"colorMask": 15,
-				"enableStencil": false,
-				"textureWrap": true,
-				"parallax": 0
+				"name": "BaseMetal",
+				"__ref": "content/Art/MaterialLibrary/Generic/Utilities.matlib"
 			}
 		}
 	}

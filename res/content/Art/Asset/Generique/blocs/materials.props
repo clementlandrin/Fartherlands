@@ -107,6 +107,10 @@
 			"Grass": {
 				"__ref": "content/Art/MaterialLibrary/Vegetation/Vegetation.matlib",
 				"name": "Grass"
+			},
+			"debris": {
+				"name": "Debris_Tileable",
+				"__ref": "content/Art/MaterialLibrary/Assets/Debris.matlib"
 			}
 		}
 	}
