@@ -302,6 +302,159 @@
 					]
 				},
 				{
+					"type": "object",
+					"name": "water_collide",
+					"x": -0.8437626348728493,
+					"y": 2.535597161411479,
+					"z": -1.9794283554496737,
+					"children": [
+						{
+							"type": "reference",
+							"name": "Box_Navmesh",
+							"source": "content/LD/Navmesh/Box_Navmesh.prefab",
+							"x": 1.749,
+							"y": -0.048977567869629465,
+							"scaleX": 0.1279,
+							"scaleY": 11.331326092497541,
+							"scaleZ": 1.9444,
+							"rotationX": -0.7165000000000001,
+							"rotationZ": -180
+						},
+						{
+							"type": "reference",
+							"name": "Box_Navmesh",
+							"source": "content/LD/Navmesh/Box_Navmesh.prefab",
+							"x": -1.749,
+							"y": -0.13330217430216618,
+							"scaleX": 0.1279,
+							"scaleY": 3.6818764904202235,
+							"scaleZ": 1.9444,
+							"rotationX": -0.7164999999999997,
+							"rotationZ": -180
+						},
+						{
+							"type": "reference",
+							"name": "Box_Navmesh",
+							"source": "content/LD/Navmesh/Box_Navmesh.prefab",
+							"x": -2.335690627085429,
+							"y": -1.982657149678212,
+							"scaleX": 0.1279,
+							"scaleY": 1.2830888422130955,
+							"scaleZ": 1.9444,
+							"rotationX": -0.7164999999999998,
+							"rotationZ": 90.00000000000001
+						},
+						{
+							"type": "reference",
+							"name": "Box_Navmesh",
+							"source": "content/LD/Navmesh/Box_Navmesh.prefab",
+							"x": -2.335690627085429,
+							"y": 1.6475830038745924,
+							"scaleX": 0.1279,
+							"scaleY": 1.2830888422130955,
+							"scaleZ": 1.9444,
+							"rotationX": -0.7164999999999998,
+							"rotationZ": 90.00000000000001
+						},
+						{
+							"type": "reference",
+							"name": "Box_Navmesh",
+							"source": "content/LD/Navmesh/Box_Navmesh.prefab",
+							"x": -1.16178470696422,
+							"y": -6.773627130202873,
+							"scaleX": 0.1279,
+							"scaleY": 3.49827757108095,
+							"scaleZ": 1.9444,
+							"rotationX": -0.7164999999999998,
+							"rotationZ": 90.00000000000001
+						},
+						{
+							"type": "reference",
+							"name": "Box_Navmesh",
+							"source": "content/LD/Navmesh/Box_Navmesh.prefab",
+							"x": 1.149613658429359,
+							"y": 5.606004541397702,
+							"scaleX": 0.1279,
+							"scaleY": 1.2619920709727792,
+							"scaleZ": 1.9444,
+							"rotationX": -0.7164999999999999,
+							"rotationZ": -89.99999999999997
+						},
+						{
+							"type": "reference",
+							"name": "Box_Navmesh",
+							"source": "content/LD/Navmesh/Box_Navmesh.prefab",
+							"x": -1.16178470696422,
+							"y": 6.58006534444083,
+							"scaleX": 0.1279,
+							"scaleY": 3.49827757108095,
+							"scaleZ": 1.9444,
+							"rotationX": -0.7164999999999998,
+							"rotationZ": 90.00000000000001
+						},
+						{
+							"type": "reference",
+							"name": "Box_Navmesh",
+							"source": "content/LD/Navmesh/Box_Navmesh.prefab",
+							"x": -2.933245562434408,
+							"y": -4.395246711795137,
+							"scaleX": 0.1279,
+							"scaleY": 4.93796688469656,
+							"scaleZ": 1.9444,
+							"rotationX": -0.7164999999999997,
+							"rotationZ": 3.4658301528294756e-14
+						},
+						{
+							"type": "reference",
+							"name": "Box_Navmesh",
+							"source": "content/LD/Navmesh/Box_Navmesh.prefab",
+							"x": -2.933245562434408,
+							"y": 4.082709603662239,
+							"scaleX": 0.1279,
+							"scaleY": 5.059782494053396,
+							"scaleZ": 1.9444,
+							"rotationX": -0.7164999999999997,
+							"rotationZ": 3.4658301528294756e-14
+						},
+						{
+							"type": "reference",
+							"name": "Box_Navmesh",
+							"source": "content/LD/Navmesh/Box_Navmesh.prefab",
+							"x": 0.6002121999165948,
+							"y": -6.229586796779512,
+							"scaleX": 0.1279,
+							"scaleY": 1.2619920709727792,
+							"scaleZ": 1.9444,
+							"rotationX": -0.7164999999999999,
+							"rotationZ": 3.4658301528294756e-14
+						},
+						{
+							"type": "reference",
+							"name": "Box_Navmesh",
+							"source": "content/LD/Navmesh/Box_Navmesh.prefab",
+							"x": 0.6002121999165948,
+							"y": 5.959878489173311,
+							"scaleX": 0.1279,
+							"scaleY": 1.2619920709727792,
+							"scaleZ": 1.9444,
+							"rotationX": -0.7164999999999999,
+							"rotationZ": 3.4658301528294756e-14
+						},
+						{
+							"type": "reference",
+							"name": "Box_Navmesh",
+							"source": "content/LD/Navmesh/Box_Navmesh.prefab",
+							"x": 1.149613658429359,
+							"y": -5.635942862752091,
+							"scaleX": 0.1279,
+							"scaleY": 1.2619920709727792,
+							"scaleZ": 1.9444,
+							"rotationX": -0.7164999999999999,
+							"rotationZ": -89.99999999999997
+						}
+					]
+				},
+				{
 					"type": "reference",
 					"name": "Box_Navmesh",
 					"source": "content/LD/Navmesh/Box_Navmesh.prefab",
@@ -765,15 +918,7 @@
 					"type": "material",
 					"name": "material",
 					"props": {
-						"Fartherlands": {
-							"mode": "PBR",
-							"blend": "None",
-							"shadows": true,
-							"culling": "Back",
-							"depthTest": "Less",
-							"colorMask": 15,
-							"enableStencil": false
-						}
+						"Fartherlands": {}
 					}
 				}
 			]
@@ -820,15 +965,7 @@
 							"type": "material",
 							"name": "material",
 							"props": {
-								"Fartherlands": {
-									"mode": "PBR",
-									"blend": "None",
-									"shadows": true,
-									"culling": "Back",
-									"depthTest": "Less",
-									"colorMask": 15,
-									"enableStencil": false
-								}
+								"Fartherlands": {}
 							},
 							"materialName": "Ground",
 							"children": [
@@ -851,15 +988,7 @@
 							"type": "material",
 							"name": "material",
 							"props": {
-								"Fartherlands": {
-									"mode": "PBR",
-									"blend": "None",
-									"shadows": true,
-									"culling": "Back",
-									"depthTest": "Less",
-									"colorMask": 15,
-									"enableStencil": false
-								}
+								"Fartherlands": {}
 							},
 							"materialName": "Wall04",
 							"children": [
@@ -884,15 +1013,7 @@
 					"type": "material",
 					"name": "material",
 					"props": {
-						"Fartherlands": {
-							"mode": "PBR",
-							"blend": "None",
-							"shadows": true,
-							"culling": "Back",
-							"depthTest": "Less",
-							"colorMask": 15,
-							"enableStencil": false
-						}
+						"Fartherlands": {}
 					}
 				}
 			]

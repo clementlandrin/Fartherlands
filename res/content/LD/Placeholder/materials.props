@@ -37,6 +37,10 @@
 			"default": {
 				"name": "BaseMetal",
 				"__ref": "content/Art/MaterialLibrary/Generic/Utilities.matlib"
+			},
+			"Material #0": {
+				"name": "Bark",
+				"__ref": "content/Art/MaterialLibrary/Vegetation/Vegetation.matlib"
 			}
 		}
 	}

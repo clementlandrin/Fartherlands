@@ -366,6 +366,36 @@
 								{
 									"type": "polygon",
 									"name": "polygon",
+									"x": -0.149879442074917,
+									"y": 10.40721582218477,
+									"z": -17.241009324765454,
+									"scaleX": 17.31,
+									"scaleY": 20.09220050050035,
+									"scaleZ": 15.000000000000004,
+									"rotationX": -90,
+									"kind": 0,
+									"args": [
+										0
+									],
+									"children": [
+										{
+											"type": "shader",
+											"name": "Triplanar",
+											"source": "content/Art/MaterialLibrary/Custom_Shader/Triplanar.shgraph",
+											"props": {
+												"Albedo": "content/Art/Asset/Wall/Diverse/Module/wall_pattern04_Albedo.png",
+												"MetallicRoughnessAO": "content/Art/Asset/Wall/Diverse/Module/wall_pattern04_MetallicRoughnessAO.png",
+												"Normal": "content/Art/Asset/Wall/Diverse/Module/wall_pattern04_Normal.png",
+												"Sharpness": 1,
+												"Offset": 0.95,
+												"Tiling": 0.2
+											}
+										}
+									]
+								},
+								{
+									"type": "polygon",
+									"name": "polygon",
 									"x": 2.17,
 									"y": -5.41,
 									"z": 19.51,
@@ -886,6 +916,36 @@
 								{
 									"type": "polygon",
 									"name": "polygon",
+									"x": -0.1499,
+									"y": 10.4072,
+									"z": -17.241,
+									"scaleX": 17.31,
+									"scaleY": 20.0922,
+									"scaleZ": 15,
+									"rotationX": -90,
+									"kind": 0,
+									"args": [
+										0
+									],
+									"children": [
+										{
+											"type": "shader",
+											"name": "Triplanar",
+											"source": "content/Art/MaterialLibrary/Custom_Shader/Triplanar.shgraph",
+											"props": {
+												"Albedo": "content/Art/Asset/Wall/Diverse/Module/wall_pattern04_Albedo.png",
+												"MetallicRoughnessAO": "content/Art/Asset/Wall/Diverse/Module/wall_pattern04_MetallicRoughnessAO.png",
+												"Normal": "content/Art/Asset/Wall/Diverse/Module/wall_pattern04_Normal.png",
+												"Sharpness": 1,
+												"Offset": 0.95,
+												"Tiling": 0.2
+											}
+										}
+									]
+								},
+								{
+									"type": "polygon",
+									"name": "polygon",
 									"x": -5.33,
 									"y": 18.31,
 									"z": 11.89,
@@ -1371,12 +1431,12 @@
 					"name": "tree",
 					"source": "content/LD/Placeholder/tree.fbx",
 					"x": -4.746332466450114,
-					"y": 0.04,
-					"z": -4.313322956971736,
-					"scaleX": 2.5025813349505555,
-					"scaleY": 2.5025813349505555,
-					"scaleZ": 2.556400288390352,
-					"rotationZ": 10.9
+					"y": -0.13978708383061855,
+					"z": -1.8001880593143413,
+					"scaleX": 2.342927905645524,
+					"scaleY": 2.342927905645524,
+					"scaleZ": 2.3933134520034915,
+					"rotationZ": 23.398568219683206
 				}
 			]
 		},
@@ -1476,6 +1536,48 @@
 			"type": "model",
 			"name": "test",
 			"source": "content/Art/Asset/Vegetation/Foliage/test.fbx",
+			"x": -0.57233988255377,
+			"y": 5.65463700138509,
+			"z": 26.57382510984977,
+			"scaleX": 1.722438992381994,
+			"scaleY": 1.722438992381994,
+			"scaleZ": 1.722438992381994,
+			"rotationX": -2.2561979345342696e-11,
+			"rotationY": -5.4106859887327006e-11,
+			"rotationZ": 1.0653121971579828e-23
+		},
+		{
+			"type": "model",
+			"name": "test",
+			"source": "content/Art/Asset/Vegetation/Foliage/test.fbx",
+			"x": -5.576601874903751,
+			"y": 8.431704722220694,
+			"z": 22.04812528118461,
+			"scaleX": 1.722438992381994,
+			"scaleY": 1.722438992381994,
+			"scaleZ": 1.722438992381994,
+			"rotationX": -2.2561979345342696e-11,
+			"rotationY": -5.4106859887327006e-11,
+			"rotationZ": -89.60707183871551
+		},
+		{
+			"type": "model",
+			"name": "test",
+			"source": "content/Art/Asset/Vegetation/Foliage/test.fbx",
+			"x": 5.6229296128476705,
+			"y": 0.27628131407152523,
+			"z": 24.85533436370853,
+			"scaleX": 1.7224389923819945,
+			"scaleY": 1.7224389923819945,
+			"scaleZ": 1.722438992381994,
+			"rotationX": -2.2561979345342696e-11,
+			"rotationY": -5.4106859887326987e-11,
+			"rotationZ": -89.50673150099122
+		},
+		{
+			"type": "model",
+			"name": "test",
+			"source": "content/Art/Asset/Vegetation/Foliage/test.fbx",
 			"x": -8.042557678895214,
 			"y": 7.261815844791066,
 			"z": 21.452104311843456,
@@ -1491,14 +1593,14 @@
 			"name": "test",
 			"source": "content/Art/Asset/Vegetation/Foliage/test.fbx",
 			"x": 7.714644262875495,
-			"y": -7.516913755681678,
-			"z": 19.13008725111189,
-			"scaleX": 1.722438992381994,
-			"scaleY": 1.722438992381994,
+			"y": -7.516913755681677,
+			"z": 18.96845511437384,
+			"scaleX": 1.7224389923819943,
+			"scaleY": 1.7224389923819943,
 			"scaleZ": 1.722438992381994,
 			"rotationX": -2.2561979345342696e-11,
-			"rotationY": -5.4106859887327006e-11,
-			"rotationZ": 1.0653121971579828e-23
+			"rotationY": -5.4106859887326987e-11,
+			"rotationZ": 176.93380392263165
 		},
 		{
 			"type": "Lake",
@@ -1528,15 +1630,15 @@
 		{
 			"type": "light",
 			"name": "light",
-			"x": -2.2774730154577165,
-			"y": -3.5497476321551478,
-			"z": 6.446875889633173,
-			"scaleX": 40,
-			"scaleY": 15.134700000000002,
-			"scaleZ": 15.134700000000002,
-			"rotationX": -14.400000000000002,
-			"rotationY": 62.89999999999998,
-			"rotationZ": -13.599999999999998,
+			"x": -1.8952270386878007,
+			"y": -1.0219615746297013,
+			"z": 12.071674248117002,
+			"scaleX": 39.99999999999999,
+			"scaleY": 15.134700000000008,
+			"scaleZ": 15.134700000000004,
+			"rotationX": -46.09868914242747,
+			"rotationY": 81.16076897450938,
+			"rotationZ": -44.1946399499756,
 			"kind": "Spot",
 			"color": 16775900,
 			"power": 2.58,
@@ -1563,10 +1665,10 @@
 			"type": "light",
 			"name": "light",
 			"x": -3.0333674128999384,
-			"y": 3.912052676282056,
+			"y": 4.535235548485109,
 			"z": 11.574217912444253,
 			"scaleX": 40,
-			"scaleY": 15.134700000000011,
+			"scaleY": 15.134700000000013,
 			"scaleZ": 15.134700000000004,
 			"rotationX": -14.400000000000004,
 			"rotationY": 62.89999999999998,

@@ -10,6 +10,22 @@
 			"scaleZ": 0.6546565666210431,
 			"children": [
 				{
+					"type": "object",
+					"name": "bubbleAnchorTop",
+					"z": 0.9871,
+					"scaleX": 1.5275,
+					"scaleY": 1.5275,
+					"scaleZ": 1.5275
+				},
+				{
+					"type": "object",
+					"name": "bubbleAnchorBottom",
+					"z": -5.4897,
+					"scaleX": 1.5275,
+					"scaleY": 1.5275,
+					"scaleZ": 1.5275
+				},
+				{
 					"type": "box",
 					"name": "box",
 					"z": 0.076
@@ -117,15 +133,7 @@
 							"colorMask": 15,
 							"enableStencil": false
 						},
-						"Fartherlands": {
-							"mode": "PBR",
-							"blend": "None",
-							"shadows": true,
-							"culling": "Back",
-							"depthTest": "Less",
-							"colorMask": 15,
-							"enableStencil": false
-						}
+						"Fartherlands": {}
 					},
 					"color": [
 						0.5294117647058824,
@@ -133,22 +141,6 @@
 						0.5294117647058824,
 						1
 					]
-				},
-				{
-					"type": "object",
-					"name": "bubbleAnchorTop",
-					"z": 1.7595941461283304,
-					"scaleX": 0.9999999999999999,
-					"scaleY": 0.9999999999999999,
-					"scaleZ": 0.9999999999999999
-				},
-				{
-					"type": "object",
-					"name": "bubbleAnchorBottom",
-					"z": -2.4804487947918274,
-					"scaleX": 0.9999999999999999,
-					"scaleY": 0.9999999999999999,
-					"scaleZ": 0.9999999999999999
 				}
 			]
 		}

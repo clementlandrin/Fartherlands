@@ -296,10 +296,10 @@
 							"source": "content/Art/Asset/Generique/blocs/beam02.fbx",
 							"x": 1.7330246959678068,
 							"y": -0.05750954923459411,
-							"z": 0.5186587583301132,
-							"scaleX": 1.3507062864558,
-							"scaleY": 1.3507062864558,
-							"scaleZ": 1.3507062864558,
+							"z": 0.5186587583301133,
+							"scaleX": 1.4005205091016726,
+							"scaleY": 1.4005205091016726,
+							"scaleZ": 1.4005205091016726,
 							"rotationZ": -90
 						},
 						{
@@ -1117,7 +1117,8 @@
 				{
 					"type": "reference",
 					"name": "Lavoir_Past",
-					"source": "content/Art/Room_template/Specific/Past/Lavoir_Past.prefab"
+					"source": "content/Art/Room_template/Specific/Past/Lavoir_Past.prefab",
+					"editMode": "Edit"
 				},
 				{
 					"type": "object",
@@ -1132,10 +1133,10 @@
 							"source": "content/Art/Asset/Generique/blocs/beam02.fbx",
 							"x": 1.7330246959678068,
 							"y": -0.05750954923459411,
-							"z": 0.5186587583301132,
-							"scaleX": 1.3507062864558,
-							"scaleY": 1.3507062864558,
-							"scaleZ": 1.3507062864558,
+							"z": 0.5186587583301133,
+							"scaleX": 1.4005205091016726,
+							"scaleY": 1.4005205091016726,
+							"scaleZ": 1.4005205091016726,
 							"rotationZ": -90
 						},
 						{
@@ -1439,11 +1440,11 @@
 					"name": "door_back",
 					"source": "gameplay/door/doorBack.prefab",
 					"x": -1.4648893902496785,
-					"y": 7.377678634482742,
+					"y": 7.428433838613016,
 					"z": 1.4976467493046846,
-					"scaleY": 0.9999999999999976,
-					"scaleZ": 0.9999999999999976,
-					"rotationX": -0.0952492417668323,
+					"scaleY": 0.9999999999999973,
+					"scaleZ": 0.9999999999999973,
+					"rotationX": -0.09524924176683226,
 					"rotationZ": -90.00000000000004
 				},
 				{
