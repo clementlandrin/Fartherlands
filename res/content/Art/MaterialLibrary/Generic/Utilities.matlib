@@ -6,14 +6,8 @@
 			"name": "Gradient",
 			"props": {
 				"Fartherlands": {
-					"mode": "BeforeTonemapping",
 					"blend": "AlphaAdd",
-					"shadows": true,
-					"culling": "Back",
-					"depthTest": "Less",
-					"colorMask": 15,
-					"enableStencil": false,
-					"alphaKill": false
+					"mode": "BeforeTonemapping"
 				}
 			},
 			"diffuseMap": "content/Art/MaterialLibrary/Textures/Utilities/gradient_AlbedoAlpha.png"
@@ -23,13 +17,8 @@
 			"name": "material",
 			"props": {
 				"Fartherlands": {
-					"mode": "BeforeTonemapping",
 					"blend": "Alpha",
-					"shadows": true,
-					"culling": "Back",
-					"depthTest": "Less",
-					"colorMask": 15,
-					"enableStencil": false
+					"mode": "BeforeTonemapping"
 				}
 			},
 			"diffuseMap": "content/Art/MaterialLibrary/Textures/Utilities/z_FillWhite.jpg",
@@ -76,13 +65,7 @@
 			"name": "Black_unlit",
 			"props": {
 				"Fartherlands": {
-					"mode": "BeforeTonemapping",
-					"blend": "None",
-					"shadows": true,
-					"culling": "Back",
-					"depthTest": "Less",
-					"colorMask": 15,
-					"enableStencil": false
+					"mode": "BeforeTonemapping"
 				}
 			},
 			"color": [
@@ -97,13 +80,7 @@
 			"name": "Blue_unlit",
 			"props": {
 				"Fartherlands": {
-					"mode": "BeforeTonemapping",
-					"blend": "None",
-					"shadows": true,
-					"culling": "Back",
-					"depthTest": "Less",
-					"colorMask": 15,
-					"enableStencil": false
+					"mode": "BeforeTonemapping"
 				}
 			},
 			"color": [
@@ -118,13 +95,7 @@
 			"name": "BaseMetal",
 			"props": {
 				"Fartherlands": {
-					"mode": "PBR",
-					"blend": "None",
-					"shadows": true,
-					"culling": "None",
-					"depthTest": "Less",
-					"colorMask": 15,
-					"enableStencil": false
+					"culling": "None"
 				}
 			},
 			"normalMap": "content/Art/MaterialLibrary/Textures/Exterior/Ocean_Normal.png",
@@ -140,15 +111,7 @@
 			"type": "material",
 			"name": "Roughness_test",
 			"props": {
-				"Fartherlands": {
-					"mode": "PBR",
-					"blend": "None",
-					"shadows": true,
-					"culling": "Back",
-					"depthTest": "Less",
-					"colorMask": 15,
-					"enableStencil": false
-				}
+				"Fartherlands": {}
 			},
 			"normalMap": "content/Art/MaterialLibrary/Textures/Utilities/Roughness_normal.png",
 			"specularMap": "content/Art/MaterialLibrary/Textures/Utilities/Roughness_test.png",
@@ -158,6 +121,15 @@
 				0.2588235294117647,
 				1
 			]
+		},
+		{
+			"type": "material",
+			"name": "Book_emissive",
+			"props": {
+				"Fartherlands": {
+					"emissive": 1
+				}
+			}
 		}
 	]
 }

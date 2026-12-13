@@ -16,8 +16,20 @@
 					"type": "model",
 					"name": "column01",
 					"source": "content/Art/Asset/Generique/blocs/column01.fbx",
-					"x": 13.0062,
-					"y": 16.9627,
+					"x": 12.921407440300058,
+					"y": 19.423228206238758,
+					"z": -1.2249,
+					"scaleX": 0.9252,
+					"scaleY": 0.9252,
+					"scaleZ": 0.9252,
+					"rotationZ": -180
+				},
+				{
+					"type": "model",
+					"name": "column01",
+					"source": "content/Art/Asset/Generique/blocs/column01.fbx",
+					"x": 22.611472666247536,
+					"y": 8.769558374230156,
 					"z": -1.2249,
 					"scaleX": 0.9252,
 					"scaleY": 0.9252,
@@ -69,15 +81,7 @@
 									"type": "material",
 									"name": "material",
 									"props": {
-										"Fartherlands": {
-											"mode": "PBR",
-											"blend": "None",
-											"shadows": true,
-											"culling": "Back",
-											"depthTest": "Less",
-											"colorMask": 15,
-											"enableStencil": false
-										}
+										"Fartherlands": {}
 									},
 									"materialName": "02 - Default",
 									"children": [
@@ -100,15 +104,7 @@
 									"type": "material",
 									"name": "material",
 									"props": {
-										"Fartherlands": {
-											"mode": "PBR",
-											"blend": "None",
-											"shadows": true,
-											"culling": "Back",
-											"depthTest": "Less",
-											"colorMask": 15,
-											"enableStencil": false
-										}
+										"Fartherlands": {}
 									},
 									"materialName": "01 - Default",
 									"children": [
@@ -145,15 +141,7 @@
 									"type": "material",
 									"name": "material",
 									"props": {
-										"Fartherlands": {
-											"mode": "PBR",
-											"blend": "None",
-											"shadows": true,
-											"culling": "Back",
-											"depthTest": "Less",
-											"colorMask": 15,
-											"enableStencil": false
-										}
+										"Fartherlands": {}
 									},
 									"materialName": "02 - Default",
 									"children": [
@@ -176,15 +164,7 @@
 									"type": "material",
 									"name": "material",
 									"props": {
-										"Fartherlands": {
-											"mode": "PBR",
-											"blend": "None",
-											"shadows": true,
-											"culling": "Back",
-											"depthTest": "Less",
-											"colorMask": 15,
-											"enableStencil": false
-										}
+										"Fartherlands": {}
 									},
 									"materialName": "01 - Default",
 									"children": [
@@ -221,15 +201,7 @@
 									"type": "material",
 									"name": "material",
 									"props": {
-										"Fartherlands": {
-											"mode": "PBR",
-											"blend": "None",
-											"shadows": true,
-											"culling": "Back",
-											"depthTest": "Less",
-											"colorMask": 15,
-											"enableStencil": false
-										}
+										"Fartherlands": {}
 									},
 									"materialName": "02 - Default",
 									"children": [
@@ -252,15 +224,7 @@
 									"type": "material",
 									"name": "material",
 									"props": {
-										"Fartherlands": {
-											"mode": "PBR",
-											"blend": "None",
-											"shadows": true,
-											"culling": "Back",
-											"depthTest": "Less",
-											"colorMask": 15,
-											"enableStencil": false
-										}
+										"Fartherlands": {}
 									},
 									"materialName": "01 - Default",
 									"children": [
@@ -296,15 +260,7 @@
 									"type": "material",
 									"name": "material",
 									"props": {
-										"Fartherlands": {
-											"mode": "PBR",
-											"blend": "None",
-											"shadows": true,
-											"culling": "Back",
-											"depthTest": "Less",
-											"colorMask": 15,
-											"enableStencil": false
-										}
+										"Fartherlands": {}
 									},
 									"materialName": "02 - Default",
 									"children": [
@@ -327,15 +283,7 @@
 									"type": "material",
 									"name": "material",
 									"props": {
-										"Fartherlands": {
-											"mode": "PBR",
-											"blend": "None",
-											"shadows": true,
-											"culling": "Back",
-											"depthTest": "Less",
-											"colorMask": 15,
-											"enableStencil": false
-										}
+										"Fartherlands": {}
 									},
 									"materialName": "01 - Default",
 									"children": [
@@ -368,15 +316,7 @@
 									"type": "material",
 									"name": "material",
 									"props": {
-										"Fartherlands": {
-											"mode": "PBR",
-											"blend": "None",
-											"shadows": true,
-											"culling": "Back",
-											"depthTest": "Less",
-											"colorMask": 15,
-											"enableStencil": false
-										}
+										"Fartherlands": {}
 									},
 									"materialName": "02 - Default",
 									"children": [
@@ -399,15 +339,7 @@
 									"type": "material",
 									"name": "material",
 									"props": {
-										"Fartherlands": {
-											"mode": "PBR",
-											"blend": "None",
-											"shadows": true,
-											"culling": "Back",
-											"depthTest": "Less",
-											"colorMask": 15,
-											"enableStencil": false
-										}
+										"Fartherlands": {}
 									},
 									"materialName": "01 - Default",
 									"children": [
@@ -442,15 +374,7 @@
 									"type": "material",
 									"name": "material",
 									"props": {
-										"Fartherlands": {
-											"mode": "PBR",
-											"blend": "None",
-											"shadows": true,
-											"culling": "Back",
-											"depthTest": "Less",
-											"colorMask": 15,
-											"enableStencil": false
-										}
+										"Fartherlands": {}
 									},
 									"materialName": "02 - Default",
 									"children": [
@@ -473,15 +397,7 @@
 									"type": "material",
 									"name": "material",
 									"props": {
-										"Fartherlands": {
-											"mode": "PBR",
-											"blend": "None",
-											"shadows": true,
-											"culling": "Back",
-											"depthTest": "Less",
-											"colorMask": 15,
-											"enableStencil": false
-										}
+										"Fartherlands": {}
 									},
 									"materialName": "01 - Default",
 									"children": [
@@ -515,15 +431,7 @@
 									"type": "material",
 									"name": "material",
 									"props": {
-										"Fartherlands": {
-											"mode": "PBR",
-											"blend": "None",
-											"shadows": true,
-											"culling": "Back",
-											"depthTest": "Less",
-											"colorMask": 15,
-											"enableStencil": false
-										}
+										"Fartherlands": {}
 									},
 									"materialName": "02 - Default",
 									"children": [
@@ -546,15 +454,7 @@
 									"type": "material",
 									"name": "material",
 									"props": {
-										"Fartherlands": {
-											"mode": "PBR",
-											"blend": "None",
-											"shadows": true,
-											"culling": "Back",
-											"depthTest": "Less",
-											"colorMask": 15,
-											"enableStencil": false
-										}
+										"Fartherlands": {}
 									},
 									"materialName": "01 - Default",
 									"children": [
@@ -591,15 +491,7 @@
 									"type": "material",
 									"name": "material",
 									"props": {
-										"Fartherlands": {
-											"mode": "PBR",
-											"blend": "None",
-											"shadows": true,
-											"culling": "Back",
-											"depthTest": "Less",
-											"colorMask": 15,
-											"enableStencil": false
-										}
+										"Fartherlands": {}
 									},
 									"materialName": "02 - Default",
 									"children": [
@@ -622,15 +514,7 @@
 									"type": "material",
 									"name": "material",
 									"props": {
-										"Fartherlands": {
-											"mode": "PBR",
-											"blend": "None",
-											"shadows": true,
-											"culling": "Back",
-											"depthTest": "Less",
-											"colorMask": 15,
-											"enableStencil": false
-										}
+										"Fartherlands": {}
 									},
 									"materialName": "01 - Default",
 									"children": [
@@ -664,15 +548,7 @@
 									"type": "material",
 									"name": "material",
 									"props": {
-										"Fartherlands": {
-											"mode": "PBR",
-											"blend": "None",
-											"shadows": true,
-											"culling": "Back",
-											"depthTest": "Less",
-											"colorMask": 15,
-											"enableStencil": false
-										}
+										"Fartherlands": {}
 									},
 									"materialName": "02 - Default",
 									"children": [
@@ -695,15 +571,7 @@
 									"type": "material",
 									"name": "material",
 									"props": {
-										"Fartherlands": {
-											"mode": "PBR",
-											"blend": "None",
-											"shadows": true,
-											"culling": "Back",
-											"depthTest": "Less",
-											"colorMask": 15,
-											"enableStencil": false
-										}
+										"Fartherlands": {}
 									},
 									"materialName": "01 - Default",
 									"children": [
@@ -737,15 +605,7 @@
 									"type": "material",
 									"name": "material",
 									"props": {
-										"Fartherlands": {
-											"mode": "PBR",
-											"blend": "None",
-											"shadows": true,
-											"culling": "Back",
-											"depthTest": "Less",
-											"colorMask": 15,
-											"enableStencil": false
-										}
+										"Fartherlands": {}
 									},
 									"materialName": "02 - Default",
 									"children": [
@@ -768,15 +628,7 @@
 									"type": "material",
 									"name": "material",
 									"props": {
-										"Fartherlands": {
-											"mode": "PBR",
-											"blend": "None",
-											"shadows": true,
-											"culling": "Back",
-											"depthTest": "Less",
-											"colorMask": 15,
-											"enableStencil": false
-										}
+										"Fartherlands": {}
 									},
 									"materialName": "01 - Default",
 									"children": [
@@ -810,15 +662,7 @@
 									"type": "material",
 									"name": "material",
 									"props": {
-										"Fartherlands": {
-											"mode": "PBR",
-											"blend": "None",
-											"shadows": true,
-											"culling": "Back",
-											"depthTest": "Less",
-											"colorMask": 15,
-											"enableStencil": false
-										}
+										"Fartherlands": {}
 									},
 									"materialName": "02 - Default",
 									"children": [
@@ -841,15 +685,7 @@
 									"type": "material",
 									"name": "material",
 									"props": {
-										"Fartherlands": {
-											"mode": "PBR",
-											"blend": "None",
-											"shadows": true,
-											"culling": "Back",
-											"depthTest": "Less",
-											"colorMask": 15,
-											"enableStencil": false
-										}
+										"Fartherlands": {}
 									},
 									"materialName": "01 - Default",
 									"children": [
@@ -882,15 +718,7 @@
 									"type": "material",
 									"name": "material",
 									"props": {
-										"Fartherlands": {
-											"mode": "PBR",
-											"blend": "None",
-											"shadows": true,
-											"culling": "Back",
-											"depthTest": "Less",
-											"colorMask": 15,
-											"enableStencil": false
-										}
+										"Fartherlands": {}
 									},
 									"materialName": "02 - Default",
 									"children": [
@@ -913,15 +741,7 @@
 									"type": "material",
 									"name": "material",
 									"props": {
-										"Fartherlands": {
-											"mode": "PBR",
-											"blend": "None",
-											"shadows": true,
-											"culling": "Back",
-											"depthTest": "Less",
-											"colorMask": 15,
-											"enableStencil": false
-										}
+										"Fartherlands": {}
 									},
 									"materialName": "01 - Default",
 									"children": [
@@ -955,15 +775,7 @@
 									"type": "material",
 									"name": "material",
 									"props": {
-										"Fartherlands": {
-											"mode": "PBR",
-											"blend": "None",
-											"shadows": true,
-											"culling": "Back",
-											"depthTest": "Less",
-											"colorMask": 15,
-											"enableStencil": false
-										}
+										"Fartherlands": {}
 									},
 									"materialName": "02 - Default",
 									"children": [
@@ -986,15 +798,7 @@
 									"type": "material",
 									"name": "material",
 									"props": {
-										"Fartherlands": {
-											"mode": "PBR",
-											"blend": "None",
-											"shadows": true,
-											"culling": "Back",
-											"depthTest": "Less",
-											"colorMask": 15,
-											"enableStencil": false
-										}
+										"Fartherlands": {}
 									},
 									"materialName": "01 - Default",
 									"children": [
@@ -1028,15 +832,7 @@
 									"type": "material",
 									"name": "material",
 									"props": {
-										"Fartherlands": {
-											"mode": "PBR",
-											"blend": "None",
-											"shadows": true,
-											"culling": "Back",
-											"depthTest": "Less",
-											"colorMask": 15,
-											"enableStencil": false
-										}
+										"Fartherlands": {}
 									},
 									"materialName": "02 - Default",
 									"children": [
@@ -1059,15 +855,7 @@
 									"type": "material",
 									"name": "material",
 									"props": {
-										"Fartherlands": {
-											"mode": "PBR",
-											"blend": "None",
-											"shadows": true,
-											"culling": "Back",
-											"depthTest": "Less",
-											"colorMask": 15,
-											"enableStencil": false
-										}
+										"Fartherlands": {}
 									},
 									"materialName": "01 - Default",
 									"children": [
@@ -1104,15 +892,7 @@
 									"type": "material",
 									"name": "material",
 									"props": {
-										"Fartherlands": {
-											"mode": "PBR",
-											"blend": "None",
-											"shadows": true,
-											"culling": "Back",
-											"depthTest": "Less",
-											"colorMask": 15,
-											"enableStencil": false
-										}
+										"Fartherlands": {}
 									},
 									"materialName": "02 - Default",
 									"children": [
@@ -1135,15 +915,7 @@
 									"type": "material",
 									"name": "material",
 									"props": {
-										"Fartherlands": {
-											"mode": "PBR",
-											"blend": "None",
-											"shadows": true,
-											"culling": "Back",
-											"depthTest": "Less",
-											"colorMask": 15,
-											"enableStencil": false
-										}
+										"Fartherlands": {}
 									},
 									"materialName": "01 - Default",
 									"children": [
@@ -1732,15 +1504,7 @@
 											"type": "material",
 											"name": "material",
 											"props": {
-												"Fartherlands": {
-													"mode": "PBR",
-													"blend": "None",
-													"shadows": true,
-													"culling": "Back",
-													"depthTest": "Less",
-													"colorMask": 15,
-													"enableStencil": false
-												}
+												"Fartherlands": {}
 											},
 											"materialName": "02 - Default",
 											"children": [
@@ -1763,15 +1527,7 @@
 											"type": "material",
 											"name": "material",
 											"props": {
-												"Fartherlands": {
-													"mode": "PBR",
-													"blend": "None",
-													"shadows": true,
-													"culling": "Back",
-													"depthTest": "Less",
-													"colorMask": 15,
-													"enableStencil": false
-												}
+												"Fartherlands": {}
 											},
 											"materialName": "01 - Default",
 											"children": [
@@ -1804,15 +1560,7 @@
 											"type": "material",
 											"name": "material",
 											"props": {
-												"Fartherlands": {
-													"mode": "PBR",
-													"blend": "None",
-													"shadows": true,
-													"culling": "Back",
-													"depthTest": "Less",
-													"colorMask": 15,
-													"enableStencil": false
-												}
+												"Fartherlands": {}
 											},
 											"materialName": "02 - Default",
 											"children": [
@@ -1835,15 +1583,7 @@
 											"type": "material",
 											"name": "material",
 											"props": {
-												"Fartherlands": {
-													"mode": "PBR",
-													"blend": "None",
-													"shadows": true,
-													"culling": "Back",
-													"depthTest": "Less",
-													"colorMask": 15,
-													"enableStencil": false
-												}
+												"Fartherlands": {}
 											},
 											"materialName": "01 - Default",
 											"children": [
@@ -1876,15 +1616,7 @@
 											"type": "material",
 											"name": "material",
 											"props": {
-												"Fartherlands": {
-													"mode": "PBR",
-													"blend": "None",
-													"shadows": true,
-													"culling": "Back",
-													"depthTest": "Less",
-													"colorMask": 15,
-													"enableStencil": false
-												}
+												"Fartherlands": {}
 											},
 											"materialName": "02 - Default",
 											"children": [
@@ -1907,15 +1639,7 @@
 											"type": "material",
 											"name": "material",
 											"props": {
-												"Fartherlands": {
-													"mode": "PBR",
-													"blend": "None",
-													"shadows": true,
-													"culling": "Back",
-													"depthTest": "Less",
-													"colorMask": 15,
-													"enableStencil": false
-												}
+												"Fartherlands": {}
 											},
 											"materialName": "01 - Default",
 											"children": [
@@ -1948,15 +1672,7 @@
 											"type": "material",
 											"name": "material",
 											"props": {
-												"Fartherlands": {
-													"mode": "PBR",
-													"blend": "None",
-													"shadows": true,
-													"culling": "Back",
-													"depthTest": "Less",
-													"colorMask": 15,
-													"enableStencil": false
-												}
+												"Fartherlands": {}
 											},
 											"materialName": "02 - Default",
 											"children": [
@@ -1979,15 +1695,7 @@
 											"type": "material",
 											"name": "material",
 											"props": {
-												"Fartherlands": {
-													"mode": "PBR",
-													"blend": "None",
-													"shadows": true,
-													"culling": "Back",
-													"depthTest": "Less",
-													"colorMask": 15,
-													"enableStencil": false
-												}
+												"Fartherlands": {}
 											},
 											"materialName": "01 - Default",
 											"children": [
@@ -2020,15 +1728,7 @@
 											"type": "material",
 											"name": "material",
 											"props": {
-												"Fartherlands": {
-													"mode": "PBR",
-													"blend": "None",
-													"shadows": true,
-													"culling": "Back",
-													"depthTest": "Less",
-													"colorMask": 15,
-													"enableStencil": false
-												}
+												"Fartherlands": {}
 											},
 											"materialName": "02 - Default",
 											"children": [
@@ -2051,15 +1751,7 @@
 											"type": "material",
 											"name": "material",
 											"props": {
-												"Fartherlands": {
-													"mode": "PBR",
-													"blend": "None",
-													"shadows": true,
-													"culling": "Back",
-													"depthTest": "Less",
-													"colorMask": 15,
-													"enableStencil": false
-												}
+												"Fartherlands": {}
 											},
 											"materialName": "01 - Default",
 											"children": [
@@ -2092,15 +1784,7 @@
 											"type": "material",
 											"name": "material",
 											"props": {
-												"Fartherlands": {
-													"mode": "PBR",
-													"blend": "None",
-													"shadows": true,
-													"culling": "Back",
-													"depthTest": "Less",
-													"colorMask": 15,
-													"enableStencil": false
-												}
+												"Fartherlands": {}
 											},
 											"materialName": "02 - Default",
 											"children": [
@@ -2123,15 +1807,7 @@
 											"type": "material",
 											"name": "material",
 											"props": {
-												"Fartherlands": {
-													"mode": "PBR",
-													"blend": "None",
-													"shadows": true,
-													"culling": "Back",
-													"depthTest": "Less",
-													"colorMask": 15,
-													"enableStencil": false
-												}
+												"Fartherlands": {}
 											},
 											"materialName": "01 - Default",
 											"children": [
@@ -2164,15 +1840,7 @@
 											"type": "material",
 											"name": "material",
 											"props": {
-												"Fartherlands": {
-													"mode": "PBR",
-													"blend": "None",
-													"shadows": true,
-													"culling": "Back",
-													"depthTest": "Less",
-													"colorMask": 15,
-													"enableStencil": false
-												}
+												"Fartherlands": {}
 											},
 											"materialName": "02 - Default",
 											"children": [
@@ -2195,15 +1863,7 @@
 											"type": "material",
 											"name": "material",
 											"props": {
-												"Fartherlands": {
-													"mode": "PBR",
-													"blend": "None",
-													"shadows": true,
-													"culling": "Back",
-													"depthTest": "Less",
-													"colorMask": 15,
-													"enableStencil": false
-												}
+												"Fartherlands": {}
 											},
 											"materialName": "01 - Default",
 											"children": [
@@ -2235,15 +1895,7 @@
 											"type": "material",
 											"name": "material",
 											"props": {
-												"Fartherlands": {
-													"mode": "PBR",
-													"blend": "None",
-													"shadows": true,
-													"culling": "Back",
-													"depthTest": "Less",
-													"colorMask": 15,
-													"enableStencil": false
-												}
+												"Fartherlands": {}
 											},
 											"materialName": "02 - Default",
 											"children": [
@@ -2266,15 +1918,7 @@
 											"type": "material",
 											"name": "material",
 											"props": {
-												"Fartherlands": {
-													"mode": "PBR",
-													"blend": "None",
-													"shadows": true,
-													"culling": "Back",
-													"depthTest": "Less",
-													"colorMask": 15,
-													"enableStencil": false
-												}
+												"Fartherlands": {}
 											},
 											"materialName": "01 - Default",
 											"children": [
@@ -2307,15 +1951,7 @@
 											"type": "material",
 											"name": "material",
 											"props": {
-												"Fartherlands": {
-													"mode": "PBR",
-													"blend": "None",
-													"shadows": true,
-													"culling": "Back",
-													"depthTest": "Less",
-													"colorMask": 15,
-													"enableStencil": false
-												}
+												"Fartherlands": {}
 											},
 											"materialName": "02 - Default",
 											"children": [
@@ -2338,15 +1974,7 @@
 											"type": "material",
 											"name": "material",
 											"props": {
-												"Fartherlands": {
-													"mode": "PBR",
-													"blend": "None",
-													"shadows": true,
-													"culling": "Back",
-													"depthTest": "Less",
-													"colorMask": 15,
-													"enableStencil": false
-												}
+												"Fartherlands": {}
 											},
 											"materialName": "01 - Default",
 											"children": [

@@ -34,13 +34,13 @@
 				"name": "Wall_Bloc",
 				"__refMode": "modelSpec"
 			},
-			"default": {
-				"name": "BaseMetal",
-				"__ref": "content/Art/MaterialLibrary/Generic/Utilities.matlib"
-			},
 			"Material #0": {
 				"name": "Bark",
 				"__ref": "content/Art/MaterialLibrary/Vegetation/Vegetation.matlib"
+			},
+			"default": {
+				"name": "Book_emissive",
+				"__ref": "content/Art/MaterialLibrary/Generic/Utilities.matlib"
 			}
 		}
 	}
