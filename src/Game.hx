@@ -1,3 +1,4 @@
+import controllers.GoddessController;
 import ent.Entity;
 import ent.interactible.Golem;
 import ent.Interactible;
@@ -191,6 +192,11 @@ class Game extends hxd.App {
 		s3d.render(e);
 		s3d.fixedPosition = false;
 		s2d.render(e);
+
+		var goddessCtrl = Std.downcast(ctrl, GoddessController);
+		if ( goddessCtrl != null && goddessCtrl.book != null )
+			goddessCtrl.book.render(e);
+		
 		if ( bench != null )
 			bench.end();
 	}
@@ -491,6 +497,10 @@ class Game extends hxd.App {
 				return false;
 		}
 		if ( console.isActive() )
+			return false;
+
+		var goddessCtrl = Std.downcast(ctrl, GoddessController);
+		if ( goddessCtrl != null && goddessCtrl.book != null )
 			return false;
 		return true;
 	}

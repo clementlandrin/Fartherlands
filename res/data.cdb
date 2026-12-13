@@ -639,6 +639,162 @@
 					"opt": null
 				}
 			]
+		},
+		{
+			"name": "pages",
+			"columns": [
+				{
+					"typeStr": "0",
+					"name": "id",
+					"opt": null,
+					"scope": null
+				},
+				{
+					"typeStr": "14",
+					"name": "gfx",
+					"opt": null
+				}
+			],
+			"lines": [
+				{
+					"id": "Page01",
+					"gfx": {
+						"file": "ui/pages/page01.jpg",
+						"size": 20,
+						"x": 0,
+						"y": 0,
+						"width": 43,
+						"height": 44
+					}
+				},
+				{
+					"id": "Page02",
+					"gfx": {
+						"file": "ui/pages/page02.jpg",
+						"size": 20,
+						"x": 0,
+						"y": 0,
+						"width": 43,
+						"height": 44
+					}
+				},
+				{
+					"id": "Page03",
+					"gfx": {
+						"file": "ui/pages/page03.jpg",
+						"size": 20,
+						"x": 0,
+						"y": 0,
+						"width": 43,
+						"height": 44
+					}
+				},
+				{
+					"id": "Page04",
+					"gfx": {
+						"file": "ui/pages/page04.jpg",
+						"size": 20,
+						"x": 0,
+						"y": 0,
+						"width": 43,
+						"height": 44
+					}
+				},
+				{
+					"id": "Page05",
+					"gfx": {
+						"file": "ui/pages/page05.jpg",
+						"size": 20,
+						"x": 0,
+						"y": 0,
+						"width": 43,
+						"height": 44
+					}
+				},
+				{
+					"id": "Page06",
+					"gfx": {
+						"file": "ui/pages/page06.jpg",
+						"size": 20,
+						"x": 0,
+						"y": 0,
+						"width": 43,
+						"height": 44
+					}
+				},
+				{
+					"id": "Page07",
+					"gfx": {
+						"file": "ui/pages/page07.jpg",
+						"size": 20,
+						"x": 0,
+						"y": 0,
+						"width": 43,
+						"height": 44
+					}
+				},
+				{
+					"id": "Page08",
+					"gfx": {
+						"file": "ui/pages/page08.jpg",
+						"size": 20,
+						"x": 0,
+						"y": 0,
+						"width": 43,
+						"height": 44
+					}
+				},
+				{
+					"id": "Page09",
+					"gfx": {
+						"file": "ui/pages/page09.jpg",
+						"size": 20,
+						"x": 0,
+						"y": 0,
+						"width": 43,
+						"height": 44
+					}
+				},
+				{
+					"id": "Page10",
+					"gfx": {
+						"file": "ui/pages/page10.jpg",
+						"size": 20,
+						"x": 0,
+						"y": 0,
+						"width": 43,
+						"height": 44
+					}
+				},
+				{
+					"id": "Page11",
+					"gfx": {
+						"file": "ui/pages/page11.jpg",
+						"size": 20,
+						"x": 0,
+						"y": 0,
+						"width": 43,
+						"height": 44
+					}
+				},
+				{
+					"id": "Page12",
+					"gfx": {
+						"file": "ui/pages/page12.jpg",
+						"size": 20,
+						"x": 0,
+						"y": 0,
+						"width": 43,
+						"height": 44
+					}
+				}
+			],
+			"separators": [],
+			"props": {
+				"editor": {
+					"index": 5
+				}
+			}
 		}
 	],
 	"customTypes": [],
