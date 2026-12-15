@@ -101,7 +101,7 @@
 				},
 				{
 					"id": "InteractibleRadius",
-					"value": 1
+					"value": 2
 				},
 				{
 					"id": "DefaultCameraWidth",

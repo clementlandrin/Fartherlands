@@ -19,7 +19,92 @@
 					"props": {
 						"id": "World_test_golem",
 						"type": 4,
-						"$cdbtype": "element"
+						"$cdbtype": "element",
+						"props": {
+							"dialog": [
+								{
+									"id": "Start",
+									"text": "!!!",
+									"target": "Next02"
+								},
+								{
+									"id": "Next02",
+									"text": "...",
+									"target": "Next03"
+								},
+								{
+									"id": "Next03",
+									"text": "...",
+									"target": "Next04"
+								},
+								{
+									"id": "Next04",
+									"text": "!!!",
+									"target": "Next05"
+								},
+								{
+									"id": "Next05",
+									"text": "D'où viens-tu?",
+									"target": "Next06"
+								},
+								{
+									"id": "Next06",
+									"text": "Tu m'as fais peur, celà fait...",
+									"target": "Choice01"
+								},
+								{
+									"id": "Choice01",
+									"text": "C'est quoi au dessus de neuf?",
+									"choices": [
+										{
+											"text": "...",
+											"target": "Reponse01"
+										},
+										{
+											"text": "dix...",
+											"target": "Reponse02"
+										}
+									]
+								},
+								{
+									"id": "Next07",
+									"text": "Les issues sont bloquées dans toutes les salles alentours...",
+									"target": "Choice02"
+								},
+								{
+									"id": "Reponse01",
+									"text": "Ca fait beaucoup plus de neuf jours que je suis seul ici...",
+									"target": "Next07"
+								},
+								{
+									"id": "Reponse02",
+									"text": "Ca fait beaucoup plus de dix jours que je suis seul ici...",
+									"target": "Next07"
+								},
+								{
+									"id": "Choice02",
+									"text": "Comment es-tu arrivé ici?",
+									"choices": [
+										{
+											"text": "Un étrange fruit m'est tombé sur la tête...",
+											"target": "Reponse03"
+										},
+										{
+											"text": "Aucune idée, je me suis réveillé dans la mousse au pied du grand arbre...",
+											"target": "Reponse04"
+										}
+									]
+								},
+								{
+									"id": "Reponse03",
+									"text": "Un fruit? Tu dois parler du grand arbre dans le bassin. On est donc tous les deux bloqués ici"
+								},
+								{
+									"id": "Reponse04",
+									"text": "Le grand arbre du bassin? On est donc tous les deux bloqués ici..."
+								}
+							]
+						}
 					},
 					"x": 3.385475509680461,
 					"y": -0.5169081420606783,
