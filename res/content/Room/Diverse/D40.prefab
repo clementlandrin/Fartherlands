@@ -1568,6 +1568,17 @@
 			"rotationX": 0.000008144609909240513,
 			"rotationY": -3.302105887650569e-11,
 			"rotationZ": -89.99999999999999
+		},
+		{
+			"type": "localFog",
+			"name": "localFog",
+			"z": 4.344578544069549,
+			"scaleX": 17.689347106691944,
+			"scaleY": 17.689347106691944,
+			"scaleZ": 13.308699158434523,
+			"cubeRoundCorner": 2,
+			"fogDensity": 0.14,
+			"color": 14612991
 		}
 	]
 }
