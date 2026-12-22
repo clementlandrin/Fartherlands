@@ -10,7 +10,7 @@
 					"scope": null
 				},
 				{
-					"typeStr": "5:Room,Door,Navmesh,Ladder,Element,Teleport,Seed,SeedPot,Chest,Elevator,Recharge,WeatherWheel,Pickable,Golem,Lever",
+					"typeStr": "5:Room,Door,Navmesh,Ladder,Element,Teleport,Seed,SeedPot,Chest,Elevator,Recharge,WeatherWheel,Pickable,Golem,Lever,Page",
 					"name": "type",
 					"opt": false
 				},
@@ -535,6 +535,11 @@
 				{
 					"typeStr": "8",
 					"name": "disableOnActivate",
+					"opt": true
+				},
+				{
+					"typeStr": "6:pages",
+					"name": "page",
 					"opt": true
 				}
 			]

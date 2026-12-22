@@ -112,6 +112,10 @@ class Console {
 			game.goddess.unlockedSkill = true;
 		});
 
+		console.add("unlockPages", function() {
+			game.state.unlockedPages = [for ( p in Data.pages.all ) p.id];
+		});
+
 		console.add("rechargeSphere", function() {
 			game.goddess.resetSphereRemainingTime();
 		});

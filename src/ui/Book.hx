@@ -46,7 +46,8 @@ class Book {
 	var animDuration = 0.0;
 
 	public function new() {
-		pages = Data.pages.all.toArrayCopy();
+		var unlocked = Game.inst.state.unlockedPages;
+		pages = [for ( p in Data.pages.all ) if ( unlocked.contains(p.id) ) p];
 		var gfx = pages[0].gfx;
 		pageRatio = gfx.height / gfx.width;
 

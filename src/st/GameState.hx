@@ -10,6 +10,8 @@ class GameState extends State {
 
 	@:s public var knowledgeRoot : KnowledgeNode;
 
+	@:s public var unlockedPages : Array<Data.PagesKind> = [];
+
 	public function new() {
 		super();
 		goddess = new ent.Goddess();

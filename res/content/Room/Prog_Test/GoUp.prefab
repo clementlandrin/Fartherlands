@@ -329,6 +329,48 @@
 			"source": "gameplay/ladder/ladderUp.prefab",
 			"x": -2.02,
 			"y": -4.86
+		},
+		{
+			"type": "box",
+			"name": "page1",
+			"props": {
+				"id": "Page1",
+				"type": 15,
+				"$cdbtype": "element",
+				"props": {
+					"page": "Page01"
+				}
+			},
+			"x": 1.974531572191307,
+			"y": -0.07079056533834516
+		},
+		{
+			"type": "box",
+			"name": "page2",
+			"props": {
+				"id": "Page1",
+				"type": 15,
+				"$cdbtype": "element",
+				"props": {
+					"page": "Page02"
+				}
+			},
+			"x": 2.086448054109258,
+			"y": -2.2999581729151255
+		},
+		{
+			"type": "box",
+			"name": "page3",
+			"props": {
+				"id": "Page1",
+				"type": 15,
+				"$cdbtype": "element",
+				"props": {
+					"page": "Page03"
+				}
+			},
+			"x": 1.9763812285587332,
+			"y": 2.31753430151544
 		}
 	]
 }

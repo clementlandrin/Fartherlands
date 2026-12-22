@@ -331,6 +331,9 @@ class Game extends hxd.App {
 					case WeatherWheel:
 						var ww = new ent.interactible.WeatherWheel();
 						e = ww;
+					case Page:
+						var page = new ent.interactible.Page();
+						e = page;
 				}
 
 				if ( e != null ) {

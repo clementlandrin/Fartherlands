@@ -43,7 +43,7 @@ class GoddessController extends PlayerController {
 			book.update(dt);
 			return;
 		}
-		if ( canControl() && sequence == null && hxd.Key.isPressed(hxd.Key.B) ) {
+		if ( canControl() && sequence == null && game.state.unlockedPages.length > 0 && hxd.Key.isPressed(hxd.Key.B) ) {
 			book = new ui.Book();
 			book.onClose = () -> book = null;
 		}
