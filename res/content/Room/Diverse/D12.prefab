@@ -284,6 +284,50 @@
 			"rotationX": -0.4763907101952134,
 			"rotationY": -0.2900438743752212,
 			"rotationZ": -89.99879419304898
+		},
+		{
+			"type": "model",
+			"name": "book",
+			"source": "content/LD/Placeholder/book.fbx",
+			"props": {
+				"id": "D12_book",
+				"type": 15,
+				"$cdbtype": "element",
+				"props": {
+					"page": "Page07"
+				}
+			},
+			"x": -6.444764372727016,
+			"y": -0.8193490892692061,
+			"z": 10.635979069855004,
+			"scaleX": 0.7552439016069121,
+			"scaleY": 0.7552439016069121,
+			"scaleZ": 0.7552439016069122,
+			"rotationX": -0.11462470224651106,
+			"rotationY": -0.032716863420592414,
+			"rotationZ": 0.00003272633789583372
+		},
+		{
+			"type": "model",
+			"name": "book",
+			"source": "content/LD/Placeholder/book.fbx",
+			"props": {
+				"id": "D12_book",
+				"type": 15,
+				"$cdbtype": "element",
+				"props": {
+					"page": "Page08"
+				}
+			},
+			"x": -6.444764372727016,
+			"y": 0.6128491635586344,
+			"z": 10.635979069855004,
+			"scaleX": 0.7552439016069121,
+			"scaleY": 0.7552439016069122,
+			"scaleZ": 0.7552439016069123,
+			"rotationX": -0.11462470224651101,
+			"rotationY": -0.032716863420592414,
+			"rotationZ": 0.00003272633789583372
 		}
 	]
 }

@@ -918,6 +918,38 @@
 					]
 				}
 			]
+		},
+		{
+			"type": "model",
+			"name": "book",
+			"source": "content/LD/Placeholder/book.fbx",
+			"props": {
+				"id": "D2_book",
+				"type": 15,
+				"$cdbtype": "element",
+				"props": {
+					"page": "Page05"
+				}
+			},
+			"x": -3.489299461018189,
+			"y": -1.4889437664262237,
+			"z": 0.6559475391826286
+		},
+		{
+			"type": "model",
+			"name": "book",
+			"source": "content/LD/Placeholder/book.fbx",
+			"props": {
+				"id": "D2_book",
+				"type": 15,
+				"$cdbtype": "element",
+				"props": {
+					"page": "Page06"
+				}
+			},
+			"x": -1.9093386070057496,
+			"y": -1.4889437664262237,
+			"z": 0.6559475391826286
 		}
 	]
 }
