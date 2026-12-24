@@ -538,8 +538,8 @@
 					"opt": true
 				},
 				{
-					"typeStr": "6:pages",
-					"name": "page",
+					"typeStr": "8",
+					"name": "pages",
 					"opt": true
 				}
 			]
@@ -622,6 +622,21 @@
 					"typeStr": "6:element",
 					"name": "ref",
 					"opt": true
+				}
+			]
+		},
+		{
+			"name": "element@props@pages",
+			"props": {
+				"hide": true
+			},
+			"separators": [],
+			"lines": [],
+			"columns": [
+				{
+					"typeStr": "6:pages",
+					"name": "ref",
+					"opt": null
 				}
 			]
 		},

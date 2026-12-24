@@ -1522,7 +1522,11 @@
 				"type": 15,
 				"$cdbtype": "element",
 				"props": {
-					"page": "Page11"
+					"pages": [
+						{
+							"ref": "Page11"
+						}
+					]
 				}
 			},
 			"x": 0.08089885667086705,
@@ -1544,7 +1548,11 @@
 				"type": 15,
 				"$cdbtype": "element",
 				"props": {
-					"page": "Page12"
+					"pages": [
+						{
+							"ref": "Page12"
+						}
+					]
 				}
 			},
 			"x": 0.08089885667086705,

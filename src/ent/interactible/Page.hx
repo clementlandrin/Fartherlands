@@ -3,7 +3,12 @@ package ent.interactible;
 class Page extends Interactible {
 
 	function isCollected() {
-		return game.state.unlockedPages.contains(inf.page.id);
+		if ( inf?.pages == null )
+			return false;
+		for ( p in inf.pages )
+			if ( !game.state.unlockedPages.contains(p.ref.id) )
+				return false;
+		return true;
 	}
 
 	override function start() {
@@ -21,7 +26,11 @@ class Page extends Interactible {
 
 	override function onInteract(ctrl : controllers.PlayerController) {
 		super.onInteract(ctrl);
-		game.state.unlockedPages.push(inf.page.id);
+		if ( inf?.pages != null ) {
+			for ( p in inf.pages )
+				if ( !game.state.unlockedPages.contains(p.ref.id) )
+					game.state.unlockedPages.push(p.ref.id);
+		}
 		obj.visible = false;
 	}
 }

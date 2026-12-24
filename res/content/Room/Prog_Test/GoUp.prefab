@@ -338,7 +338,14 @@
 				"type": 15,
 				"$cdbtype": "element",
 				"props": {
-					"page": "Page01"
+					"pages": [
+						{
+							"ref": "Page01"
+						},
+						{
+							"ref": "Page02"
+						}
+					]
 				}
 			},
 			"x": 1.974531572191307,
@@ -352,7 +359,14 @@
 				"type": 15,
 				"$cdbtype": "element",
 				"props": {
-					"page": "Page02"
+					"pages": [
+						{
+							"ref": "Page01"
+						},
+						{
+							"ref": "Page02"
+						}
+					]
 				}
 			},
 			"x": 2.086448054109258,
@@ -364,10 +378,7 @@
 			"props": {
 				"id": "Page1",
 				"type": 15,
-				"$cdbtype": "element",
-				"props": {
-					"page": "Page03"
-				}
+				"$cdbtype": "element"
 			},
 			"x": 1.9763812285587332,
 			"y": 2.31753430151544
